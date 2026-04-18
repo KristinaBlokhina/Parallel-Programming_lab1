@@ -1,0 +1,14 @@
+C:\Users\celce\Desktop\SumThread\SumThread\bin\Debug\net8.0\SumThread.exe
+C:\Users\celce\Desktop\SumThread\SumThread\bin\Debug\net8.0\SumThread.deps.json
+C:\Users\celce\Desktop\SumThread\SumThread\bin\Debug\net8.0\SumThread.runtimeconfig.json
+C:\Users\celce\Desktop\SumThread\SumThread\bin\Debug\net8.0\SumThread.dll
+C:\Users\celce\Desktop\SumThread\SumThread\bin\Debug\net8.0\SumThread.pdb
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\SumThread.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\SumThread.AssemblyInfoInputs.cache
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\SumThread.AssemblyInfo.cs
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\SumThread.csproj.CoreCompileInputs.cache
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\SumThread.dll
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\refint\SumThread.dll
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\SumThread.pdb
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\SumThread.genruntimeconfig.cache
+C:\Users\celce\Desktop\SumThread\SumThread\obj\Debug\net8.0\ref\SumThread.dll
